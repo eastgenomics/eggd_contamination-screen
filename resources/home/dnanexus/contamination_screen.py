@@ -154,7 +154,7 @@ def parse_args() -> argparse.Namespace:
         "--freemix-threshold", type=float, default=0.05,
         metavar="FRAC",
         help="Minimum recipient FREEMIX fraction (0–1) required for flagging "
-             "when --freemix-file is provided (default: %(default)s = 15%%).",
+             "when --freemix-file is provided (default: %(default)s = 5%%).",
     )
     args = p.parse_args()
 
