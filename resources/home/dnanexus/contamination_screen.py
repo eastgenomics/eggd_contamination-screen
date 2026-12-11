@@ -151,7 +151,7 @@ def parse_args() -> argparse.Namespace:
              "when this file is supplied, regardless of threshold.",
     )
     p.add_argument(
-        "--freemix-threshold", type=float, default=0.15,
+        "--freemix-threshold", type=float, default=0.05,
         metavar="FRAC",
         help="Minimum recipient FREEMIX fraction (0–1) required for flagging "
              "when --freemix-file is provided (default: %(default)s = 15%%).",
@@ -593,7 +593,7 @@ def _apply_flags(
     non_unity_count_thresh: int,
     n_shared_z_thresh: float,
     freemix: Optional[dict] = None,
-    freemix_threshold: float = 0.15,
+    freemix_threshold: float = 0.05,
 ) -> pd.DataFrame:
     """Convert results to DataFrame and flag pairs based on NON-UNITY peak.
 

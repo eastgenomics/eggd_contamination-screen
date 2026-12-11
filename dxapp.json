@@ -3,9 +3,9 @@
   "title": "eggd_contamination-screen",
   "summary": "DNANexus app wrapper around contamination-screen.py",
   "dxapi": "1.0.0",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "properties": {
-    "githubRelease": "1.0.0"
+    "githubRelease": "1.1.0"
     },
   "inputSpec": [
     {
@@ -82,7 +82,7 @@
     {
       "name": "freemix_threshold",
       "class": "float",
-      "default": 0.15,
+      "default": 0.05,
       "label": "Minimum FREEMIX threshold",
       "help": "Minimum recipient FREEMIX fraction (0–1) required for flagging."
     },
