@@ -23,7 +23,7 @@ The typical use case is for running regular pairwise contamination checking, per
 - `-imin_dp`: Minimum read depth (`FORMAT/DP`) to retain a variant. The filter expression is `DP < min_dp`, so `DP=99` is retained by default - this matches the clinical pipeline expression `FORMAT/DP<99`. (Default: 99)
 - `-imax_gnomad`: Exclude variants with gnomAD AF greater than, or equal to, this value. Very common variants (AF > 0.40) produce false 2:1 ratio signals when one sample is hom-alt and the other is het. Set to 1.0 to disable. (Default: 0.4)
 - `-imin_shared`: Minimum number of informative shared variants required before assessing a pair. (Default: 10)
-- `-ifreemix_threshold`: Minimum recipient FREEMIX fraction (0–1) required for flagging. (Default: 0.15)
+- `-ifreemix_threshold`: Minimum recipient FREEMIX fraction (0–1) required for flagging. (Default: 0.05)
 - `-inon_unity_count`: Flag a pair if the non-unity peak contains at least this many variants. (Default: 10)
 - `-in_shared_z`: Flag a pair only if the within-run z-score of shared-variant count meets or exceeds this threshold (computed across all pairs in the run). Flagging occurs only when the `-inon_unity_count` threshold is also met. (Default: 2.0)
 - `-iinclude_non_pass`: Include non-PASS variants. (Default: false)
